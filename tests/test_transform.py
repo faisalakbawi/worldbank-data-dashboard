@@ -10,8 +10,8 @@ def _write(tmp_path: Path, entries) -> Path:
     return p
 
 
-def test_parse_skips_nulls_and_sorts():
-    p = _write(None or __import__("pathlib").Path("/tmp/wbtest"), [
+def test_parse_skips_nulls_and_sorts(tmp_path):
+    p = _write(tmp_path, [
         {"country": {"id": "IT", "value": "Italy"}, "countryiso3code": "ITA",
          "date": "2001", "value": "2.5"},
         {"country": {"id": "IT", "value": "Italy"}, "countryiso3code": "ITA",
@@ -25,6 +25,5 @@ def test_parse_skips_nulls_and_sorts():
     assert rows[1]["value"] == 2.5
 
 
-def test_parse_empty_file():
-    p = _write(__import__("pathlib").Path("/tmp/wbtest"), [])
-    assert parse_raw(p) == []
+def test_parse_empty_file(tmp_path):
+    assert parse_raw(_write(tmp_path, [])) == []
