@@ -1,0 +1,2002 @@
+[
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2024",
+  "value": 3.4,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2023",
+  "value": 3.071,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2022",
+  "value": 3.137,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2021",
+  "value": 3.594,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2020",
+  "value": 3.881,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2019",
+  "value": 3.163,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2018",
+  "value": 3.384,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2017",
+  "value": 3.781,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2016",
+  "value": 4.104,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2015",
+  "value": 4.612,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2014",
+  "value": 4.979,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2013",
+  "value": 5.316,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2012",
+  "value": 5.372,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2011",
+  "value": 5.967,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2010",
+  "value": 7.043,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2009",
+  "value": 7.88,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2008",
+  "value": 7.508,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2007",
+  "value": 8.732,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2006",
+  "value": 10.277,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2005",
+  "value": 11.193,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2004",
+  "value": 10.727,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2003",
+  "value": 9.779,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2002",
+  "value": 8.482,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2001",
+  "value": 7.773,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "DE",
+   "value": "Germany"
+  },
+  "countryiso3code": "DEU",
+  "date": "2000",
+  "value": 7.917,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2024",
+  "value": 11.4,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2023",
+  "value": 12.179,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2022",
+  "value": 13.033,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2021",
+  "value": 14.914,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2020",
+  "value": 15.532,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2019",
+  "value": 14.104,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2018",
+  "value": 15.255,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2017",
+  "value": 17.224,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2016",
+  "value": 19.635,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2015",
+  "value": 22.057,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2014",
+  "value": 24.441,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2013",
+  "value": 26.094,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2012",
+  "value": 24.789,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2011",
+  "value": 21.39,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2010",
+  "value": 19.86,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2009",
+  "value": 17.857,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2008",
+  "value": 11.254,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2007",
+  "value": 8.232,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2006",
+  "value": 8.452,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2005",
+  "value": 9.146,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2004",
+  "value": 11.09,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2003",
+  "value": 11.283,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2002",
+  "value": 11.146,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2001",
+  "value": 10.348,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "ES",
+   "value": "Spain"
+  },
+  "countryiso3code": "ESP",
+  "date": "2000",
+  "value": 13.785,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2024",
+  "value": 5.92300803762815,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2023",
+  "value": 6.02643653344515,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2022",
+  "value": 6.16137258045926,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2021",
+  "value": 7.02659354012655,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2020",
+  "value": 7.05471356704802,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2019",
+  "value": 6.67705052747452,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2018",
+  "value": 7.24247265095853,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2017",
+  "value": 8.13208945121752,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2016",
+  "value": 9.1056944627421,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2015",
+  "value": 10.0165353301996,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2014",
+  "value": 10.8255885011473,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2013",
+  "value": 11.3511730368596,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2012",
+  "value": 10.8758482088061,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2011",
+  "value": 9.92888294564936,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2010",
+  "value": 9.87327234610775,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2009",
+  "value": 9.21120412957521,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2008",
+  "value": 7.24163431745465,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2007",
+  "value": 7.5031053820411,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2006",
+  "value": 8.68896256105534,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2005",
+  "value": 9.63100586720302,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2004",
+  "value": 9.86057517861666,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2003",
+  "value": 9.70782702151942,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2002",
+  "value": 9.5656358156472,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2001",
+  "value": 9.20662418982847,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "EU",
+   "value": "European Union"
+  },
+  "countryiso3code": "EUU",
+  "date": "2000",
+  "value": 9.6992067646065,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2024",
+  "value": 7.4,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2023",
+  "value": 7.335,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2022",
+  "value": 7.303,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2021",
+  "value": 7.871,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2020",
+  "value": 8.009,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2019",
+  "value": 8.415,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2018",
+  "value": 9.018,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2017",
+  "value": 9.409,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2016",
+  "value": 10.057,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2015",
+  "value": 10.354,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2014",
+  "value": 10.273,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2013",
+  "value": 9.913,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2012",
+  "value": 9.841,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2011",
+  "value": 9.228,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2010",
+  "value": 9.279,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2009",
+  "value": 9.122,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2008",
+  "value": 7.386,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2007",
+  "value": 8.008,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2006",
+  "value": 8.832,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2005",
+  "value": 8.882,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2004",
+  "value": 8.914,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2003",
+  "value": 8.306,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2002",
+  "value": 8.702,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2001",
+  "value": 8.61,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "FR",
+   "value": "France"
+  },
+  "countryiso3code": "FRA",
+  "date": "2000",
+  "value": 10.218,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2024",
+  "value": 6.5,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2023",
+  "value": 7.627,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2022",
+  "value": 8.069,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2021",
+  "value": 9.497,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2020",
+  "value": 9.192,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2019",
+  "value": 9.884,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2018",
+  "value": 10.538,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2017",
+  "value": 11.211,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2016",
+  "value": 11.688,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2015",
+  "value": 11.896,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2014",
+  "value": 12.683,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2013",
+  "value": 12.149,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2012",
+  "value": 10.655,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2011",
+  "value": 8.359,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2010",
+  "value": 8.363,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2009",
+  "value": 7.749,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2008",
+  "value": 6.723,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2007",
+  "value": 6.076,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2006",
+  "value": 6.777,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2005",
+  "value": 7.73,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2004",
+  "value": 7.866,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2003",
+  "value": 8.869,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2002",
+  "value": 9.211,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2001",
+  "value": 9.599,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ },
+ {
+  "indicator": {
+   "id": "SL.UEM.TOTL.ZS",
+   "value": "Unemployment, total (% of total labor force) (modeled ILO estimate)"
+  },
+  "country": {
+   "id": "IT",
+   "value": "Italy"
+  },
+  "countryiso3code": "ITA",
+  "date": "2000",
+  "value": 10.834,
+  "unit": "",
+  "obs_status": "",
+  "decimal": 1
+ }
+]
