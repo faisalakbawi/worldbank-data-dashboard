@@ -30,16 +30,20 @@ Economies: Italy, Germany, France, Spain, and the EU aggregate. 2000-latest.
 
 ## What the data shows (as of the Dec 8, 2026 fetch)
 
-- Italy's unemployment fell from a 2014 peak (~12.7%) to its lowest level in
-  the series, converging toward the EU aggregate, while Spain remains the
-  outlier above 11% despite a long decline from its 2013 peak (~26%).
-- GDP per capita: Italy has barely grown since 2000 in current US dollars
-  while Germany and France pulled ahead - the chart makes the stagnation
-  obvious in a way a number table does not.
-- CO2 per capita: all four countries decline over the period; Italy tracks
-  below Germany, slightly above France (nuclear) until recently.
-- Internet use: the 2000 gap (Italy ~23%, Germany ~30%) has closed to a few
-  points; the EU aggregate converges near 90%.
+- Italy's unemployment fell from a 2014 peak (~12.7%) to 6.5% in 2024,
+  near its series low (6.1% in 2007) and close to the EU aggregate (5.9%),
+  while Spain remains the outlier at 11.4% despite a long decline from its
+  2013 peak (~26%).
+- GDP per capita: Italy's 2024 value ($40.4k) is still below its 2008 peak
+  ($40.8k) in current US dollars, while Germany went from $23.9k to $56.1k
+  over 2000-2024 - the chart makes the lost decade obvious in a way a number
+  table does not.
+- CO2 per capita: all four countries decline over the period; Italy ends
+  (5.1t) below Germany (6.9t), above France (4.0t).
+- Internet use: the 2000 gap (Italy 23%, Germany 30%) has closed; in 2024
+  Italy (89%) sits a few points below Germany (93%). The World Bank publishes
+  no EU aggregate for this indicator, so the dashboard shows the four
+  countries only.
 
 Numbers shift slightly as the World Bank revises; the pipeline re-fetches on
 demand and the committed raw JSON is the snapshot these statements came from.
