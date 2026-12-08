@@ -1,0 +1,3 @@
+# The dashboard HTML is generated output (charts embedded as base64); don't
+# let it dominate the language bar.
+dashboard/index.html linguist-vendored
